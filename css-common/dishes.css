@@ -146,9 +146,6 @@
 
 @media(max-width: 768px) {
 
-    .dishes__item:last-child {
-        display: none;
-    }
 
     .dishes__list {
         flex-wrap: wrap;
@@ -162,6 +159,6 @@
 @media(max-width: 576px) {
     .dishes__item {
         min-width: 0;
-        flex: 1 1 calc((100% - 22px) / 2);
+        flex: 0 1 calc((100% - 22px) / 2);
     }
 }

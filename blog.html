@@ -58,11 +58,15 @@
             <div class="container">
                 <div class="hero__wrapper">
                     <picture>
+                        <source media="(max-width: 440px)" srcset="img-blog/hero-blog-mobile.jpg">
                         <source media="(max-width: 1024px)" srcset="img-blog/hero-blog-tablet.jpg">
                         <img class="hero__img" src="img-blog/hero-blog.jpg" alt="">
                     </picture>
                     
                     <div class="hero__box">
+                        <p class="hero__type item-type--healthy">
+                            Healthy
+                        </p>
                         <h3 class="hero__title">
                             The Chicken King
                         </h3>
@@ -72,13 +76,13 @@
                             </p>
                             <span class="hero__dot">&bull;</span>
                             <div class="hero__raiting">
-                                <img src="img-blog/star-blog.svg" alt="star">
+                                <img class="hero__star" src="img-blog/star-blog.svg" alt="star">
                                 4.8
                             </div>
 
                         </div>
                         <button class="hero__favorite">
-                            <img src="img-blog/blog-mark.svg" alt="mark">
+                            <img class="hero__favorite-img" src="img-blog/blog-mark.svg" alt="mark">
                         </button>
                     </div>
                 </div>

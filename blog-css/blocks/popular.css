@@ -1,13 +1,13 @@
 
 
 .popular {
-    padding: 74px 0 74px;
+    padding: clamp(48px, 38.85px + 2.44vw, 74px) 0 clamp(48px, 38.85px + 2.44vw, 74px);
 }
 
 .popular__title {
-    margin-bottom: 60px;
+    margin-bottom: clamp(49px, 45.13px + 1.03vw, 60px);
     font-weight: 600;
-font-size: 35px;
-line-height: 73%;
+font-size: clamp(25px, 21.48px + 0.94vw, 35px);
+line-height: 120%;
 color: #323142;
 }

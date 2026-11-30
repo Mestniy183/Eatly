@@ -4,8 +4,8 @@
 }
 .vegetables__title {
     font-weight: 600;
-font-size: 35px;
-line-height: 73%;
+font-size: clamp(25px, 21.48px + 0.94vw, 35px);
+line-height: 120%;
 color: #323142;
 margin-bottom: 60px;
 }

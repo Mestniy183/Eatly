@@ -1,9 +1,10 @@
 .hero {
-    padding: 106px 0 74px;
+    padding: clamp(60px, 43.80px + 4.32vw, 106px) 0 clamp(49px, 40.20px + 2.35vw, 74px);
 }
 
 .hero__img {
     border-radius: 30px 30px 0 0;
+    width: 100%;
 }
 
 .hero__wrapper {}
@@ -14,6 +15,9 @@
     background-color: white;
     border-radius: 0 0 30px 30px;
 
+}
+.hero__type {
+ display: none;
 }
 
 .hero__title {
@@ -56,6 +60,10 @@
     place-items: center;
 }
 
+.hero__favorite-img {
+    width: clamp(12px, 8.13px + 1.03vw, 23px);
+}
+
 .hero__dot {
     font-weight: 400;
     font-size: 26px;
@@ -63,10 +71,30 @@
     color: #8e97a6;
 }
 
+.hero__star {
+    width: clamp(20px, 14.72px + 1.41vw, 35px);
+}
+
 @media(max-width: 1024px) {
     .hero__box {
         padding: 18px 31px 22px 33px;
-        max-width: 881px;
-    }
-    
+    } 
+}
+
+@media(max-width: 576px) {
+.hero__box {
+    flex-direction: column;
+    position: relative;
+}
+.hero__favorite {
+    position: absolute;
+    right: 21px;
+    bottom: 13px;
+}
+.hero__type {
+ display: block;
+}
+.hero__raiting {
+    gap: 5px;
+}
 }
