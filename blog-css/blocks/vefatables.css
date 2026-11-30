@@ -1,0 +1,11 @@
+.vegetables {
+    padding: 74px 0 74px;
+    border-bottom: 1px solid #cbcbcb;
+}
+.vegetables__title {
+    font-weight: 600;
+font-size: 35px;
+line-height: 73%;
+color: #323142;
+margin-bottom: 60px;
+}

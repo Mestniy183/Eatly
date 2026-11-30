@@ -76,14 +76,14 @@
 }
 
 .faq__icon::before {
-    width: 10px;
+    width: clamp(5px, 3.24px + 0.47vw, 10px);
     height: 1px;
     transform: translate(-50%, -50%);
 }
 
 .faq__icon::after {
     width: 1px;
-    height: 10px;
+    height: clamp(5px, 3.24px + 0.47vw, 10px);
     transform: translate(-50%, -50%);
 }
 

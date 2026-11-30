@@ -2,10 +2,11 @@
 @import 'fonts.css';
 @import 'variables.css';
 @import 'base.css';
-@import 'blocks/header.css';
+@import '../css-common/header.css';
 @import 'blocks/hero.css';
 @import 'blocks/restaurants.css';
 @import 'blocks/dishes.css';
-@import 'blocks/faq.css';
-@import 'blocks/footer.css';
+@import '../css-common/dishes.css';
+@import '../css-common/faq.css';
+@import '../css-common/footer.css';
 
