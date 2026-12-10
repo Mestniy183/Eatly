@@ -1,0 +1,49 @@
+.hero {
+    margin-top: clamp(48px, 41.66px + 1.69vw, 66px);
+}
+
+.container {}
+
+.hero__wrapper {
+    
+}
+
+.hero__box {
+    position: relative;
+    background: #5c4eae;
+    height: clamp(180px, 125.77px + 14.46vw, 334px);
+    padding: clamp(21px, 12.90px + 2.16vw, 44px);
+}
+
+.hero__title {
+    font-weight: 600;
+    font-size: clamp(15px, 6.20px + 2.35vw, 40px);
+    line-height: 120%;
+    letter-spacing: -0.03em;
+    color: #f9f9f9;
+    text-align: center;
+}
+
+.hero__img {
+    position: relative;
+    margin: clamp(-265px, -82.46px + -12.68vw, -130px) auto 0;
+    z-index: 1;
+}
+
+.hero__title::before {
+    content: '';
+    background-image: url(../../img-pricing/hero/dekor.svg);
+    background-repeat: no-repeat;
+    position: absolute;
+    width: clamp(32px, 14.04px + 4.79vw, 83px);
+    height: clamp(30px, 13.10px + 4.51vw, 78px);
+    background-size: contain;
+    top: clamp(30px, -2.00px + 3.13vw, 43px);
+    left: clamp(79px, -41.77px + 32.21vw, 422px);
+}
+
+@media(max-width: 576px) {
+    .hero__img{
+        
+    }
+}

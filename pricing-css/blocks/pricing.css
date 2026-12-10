@@ -1,0 +1,226 @@
+.pricing {
+    padding: 73px 0 105px;
+}
+
+
+
+.pricing__wrapper--big {
+    flex-direction: column;
+    display: flex;
+    background: #f9f9f9;
+    box-shadow: 0 33px 92px rgba(50, 49, 66, 0.15);
+    padding: clamp(31px, 22.90px + 2.16vw, 54px) 0 clamp(32px, 24.25px + 2.07vw, 54px) 0;
+}
+
+.pricing__row {
+    display: grid;
+    grid-template-columns: 1fr 0.7fr 158px;
+
+}
+
+.pricing__row--head,
+.pricing__row--prices,
+.pricing__features {
+    border-bottom: 1px solid #cbcbcb;
+}
+
+.pricing__row--head {
+    padding-bottom: 37px;
+}
+
+.pricing__row--prices {
+    padding: 40px 0;
+}
+
+.pricing__features {
+    padding: 50px 0 60px;
+}
+
+.pricing__cell {}
+
+.pricing__title {
+    margin-bottom: clamp(17px, 14.18px + 0.75vw, 25px);
+    font-weight: 600;
+    font-size: clamp(26px, 22.83px + 0.85vw, 35px);
+    line-height: 120%;
+    letter-spacing: -0.03em;
+    color: #282828;
+}
+
+.pricing__text {
+    font-weight: 500;
+    font-size: clamp(11px, 9.24px + 0.47vw, 16px);
+    line-height: 150%;
+    color: #6e757c;
+    max-width: 150px;
+}
+
+.pricing__row--prices {}
+
+.price {
+    display: flex;
+}
+
+.price__currency {
+    font-weight: 600;
+    font-size: clamp(17px, 14.54px + 0.66vw, 24px);
+    line-height: 133%;
+    color: #272e35;
+}
+
+.price__amout {
+    font-weight: 600;
+    font-size: clamp(45px, 38.31px + 1.78vw, 64px);
+    line-height: 113%;
+    color: #272e35;
+}
+
+.price__period {
+    font-weight: 500;
+    font-size: clamp(11px, 9.24px + 0.47vw, 16px);
+    ;
+    line-height: 150%;
+    color: #6e757c;
+    align-self: flex-end;
+}
+
+.pricing__features {}
+
+.pricing__features-title {
+    font-weight: 600;
+    font-size: clamp(13px, 9.13px + 1.03vw, 24px);
+    line-height: 133%;
+    color: #272e35;
+    margin-bottom: 48px;
+}
+
+.pricing__features-list {
+    display: flex;
+    gap: 35px;
+    flex-direction: column;
+}
+
+.pricing__row,
+.pricing__features {
+    padding-right: clamp(65px, 55.49px + 2.54vw, 92px);
+    padding-left: clamp(46px, 39.31px + 1.78vw, 65px);
+}
+
+.pricing__features .pricing__row {
+    padding: 0;
+}
+
+.pricing__row--feature {}
+
+.pricing__feature-name {
+    font-weight: 500;
+    font-size: clamp(11px, 7.13px + 1.03vw, 22px);
+    line-height: 145%;
+    color: #606060;
+}
+
+.pricing__icon {}
+
+.pricing__row {}
+
+.pricing__cell {}
+
+.pricing__row--actions {
+    padding-top: 44px;
+}
+
+.pricing__btn {
+    font-weight: 500;
+    font-size: clamp(11px, 9.24px + 0.47vw, 16px);
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: #f9f9f9;
+    background: #6c5fbc;
+    border-radius: 12px;
+    padding: clamp(12px, 10.24px + 0.47vw, 17px) clamp(18px, 15.54px + 0.66vw, 25px) clamp(13px, 11.24px + 0.47vw, 18px) clamp(19px, 16.54px + 0.66vw, 26px);
+}
+
+@media(max-width: 768px) {
+    .pricing__wrapper--big {
+        display: none;
+    }
+
+    .pricing {
+      border-bottom: 1px solid #cbcbcb; 
+    }
+
+    .pricing__item-wrapper {
+        border-bottom: 1px solid #cbcbcb;
+        padding-bottom: 24px;
+        margin-bottom: 24px;
+        display: flex;
+    }
+
+    .pricing__text {
+        max-width: 105px;
+        margin-bottom: 16px;
+    }
+
+    .pricing__btn {
+        margin-bottom: 33px;
+        display: block;
+    }
+
+    .pricing__list {
+        display: flex;
+        flex-direction: column;
+        gap: 38px;
+    }
+
+    .pricing__item {
+        background-color: #eee;
+        border-radius: 15px;
+        padding: 31px 28px 32px 24px;
+    }
+
+    .pricing__feature-btn {
+        font-weight: 700;
+        font-size: 13px;
+        line-height: 150%;
+        color: #272e35;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        
+    }
+
+    .pricing__feature-btn::after {
+        content: '';
+        background-image: url(../../img-pricing/pricing/arrow-icon.svg);
+        width: 11px;
+        height: 6px;
+        background-size: contain;
+        background-repeat: no-repeat;
+        transition: 0.3s;
+    }
+    .pricing__features-list {
+        display: flex;
+        gap: 12px;
+        transition: 0.3s;
+        max-height: 0;
+        overflow: hidden;
+        margin: 0;
+    }
+
+     .pricing__item.open .pricing__features-list{
+        margin-top: 24px;
+    } 
+
+    .pricing__feature-item {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+    }
+    .pricing__icon {
+        width: 19px;
+        height: 19px;
+    }
+    .pricing__item.open  .pricing__feature-btn::after{
+        transform: rotate(180deg);
+    }
+}

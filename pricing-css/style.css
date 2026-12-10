@@ -1,0 +1,10 @@
+@import 'normalize.css';
+@import 'fonts.css';
+@import 'variables.css';
+@import 'base.css';
+@import '../css-common/header.css';
+@import '../css-common/footer.css';
+@import 'blocks/hero.css';
+@import 'blocks/pricing.css';
+@import 'blocks/purshases.css';
+@import 'blocks/reviews.css';
