@@ -1,0 +1,193 @@
+.main {}
+
+.contact {
+    padding-top: clamp(51px, -4.99px + 14.93vw, 210px);
+    padding-bottom: clamp(100px, 60.56px + 10.52vw, 212px);
+}
+
+.container {}
+
+.contact__wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+    gap: clamp(46px, -263.71px + 40.33vw, 317px);
+}
+
+.contact__left {
+    background: #6c5fbc;
+    padding: clamp(24px, -44.57px + 8.93vw, 84px)  clamp(93px, 80.43px + 1.64vw, 104px) clamp(24px, -44.57px + 8.93vw, 84px) 91px;
+    position: relative;
+    margin-left: calc(-50vw + 50%);
+}
+
+.contact__left-title {
+    font-weight: 600;
+    font-size: clamp(34px, -2.1923rem + 5.7692vw, 48px);
+    line-height: 105%;
+    color: #f9f9f9;
+    white-space: nowrap;
+}
+.contact__left-title--mobile {
+    display: none;
+}
+
+.contact__left-title::before {
+    content: '';
+    background-image: url(../../img-contact/decor.svg);
+    width: clamp(21px, 15.00px + 1.04vw, 30px);
+    height: clamp(40px, 29.33px + 1.85vw, 56px);
+    position: absolute;
+    top: 6%;
+    left: 11%;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.contact__arrow-icon {}
+
+.contact__phone {
+    position: absolute;
+    bottom: -7%;
+    right: clamp(-218px, 176.29px + -27.38vw, -34px);
+    height: clamp(550px, 365.38px + 18.03vw, 625px);
+}
+
+.contact__right {
+    max-width: 493px;
+    position: relative;
+}
+
+.contact__right-title {
+    font-weight: 600;
+    font-size: clamp(28px, 20.00px + 1.39vw, 40px);
+    line-height: 139%;
+    color: #252525;
+    margin-bottom: clamp(43px, -3.77px + 4.57vw, 62px);
+    white-space: nowrap;
+}
+
+.contact__right-title--purple {
+    color: #6c5fbc;
+}
+
+.contact__form {}
+
+.contact__input {
+    border: 2px solid #6c5fbc;
+    border-radius: 17px;
+    padding: clamp(18px, 15.54px + 0.66vw, 25px);
+    width: 100%;
+}
+.contact__input::placeholder, .contact__textarea::placeholder {
+font-size: clamp(10px, 7.89px + 0.56vw, 16px);
+text-transform: uppercase;
+}
+
+.contact__input:first-child {
+    margin-bottom: clamp(18px, -1.69px + 1.92vw, 26px);
+}
+
+.contact__input:nth-child(2) {
+    margin-bottom: clamp(36px, -3.38px + 3.85vw, 52px);
+}
+
+.contact__textarea {
+    border: 2px solid #6c5fbc;
+    border-radius: 18px;
+    padding: clamp(14px, 11.18px + 0.75vw, 22px) clamp(17px, 13.48px + 0.94vw, 27px);
+    width: 100%;
+    min-height: clamp(210px, 162.46px + 12.68vw, 345px);
+    margin-bottom: clamp(31px, 1.46px + 2.88vw, 43px);
+    resize: none;
+}
+
+.contact__form-btn {
+    background: #6c5fbc;
+    border-radius: 16px;
+    padding: 23px 20px;
+    width: 100%;
+    font-weight: 500;
+    font-size: clamp(13px, 10.54px + 0.66vw, 20px);
+    letter-spacing: 0.03em;
+    text-transform: capitalize;
+    color: #f9f9f9;
+}
+
+.contact__form-btn::before {
+    content: '';
+    background-image: url(../../img-contact/contact-arrow.svg);
+    width: clamp(87px, -1.62px + 8.65vw, 123px);
+    height: clamp(87px, -1.62px + 8.65vw, 123px);
+    position: absolute;
+    background-size: contain;
+    right: 100%;
+}
+
+@media(max-width: 1024px) {
+    .contact__form-btn::before {
+        right: 93%;
+        bottom: -8%;
+    }
+}
+
+@media(max-width: 768px) {
+    .contact__left {
+        margin-left: 0;
+        min-height: 150px;
+    }
+
+    .contact__wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact__form-btn::before {
+        display: none;
+    }
+
+    .contact__phone {
+        display: none;
+    }
+
+    .contact__arrow-icon {
+        display: none;
+    }
+
+
+    .contact__left-title::before {
+        width: 80px;
+        height: 86px;
+        top: 50%;
+        right: 100%;
+        left: auto;
+        background-position: center;
+        background-size: auto;
+        background-image: url(../../img-contact/arrow-left-mobile.svg);
+    }
+
+    .contact__right-title {
+        display: none;
+    }
+
+    .contact__right {
+        max-width: none;
+    }
+
+    .contact__left {
+        width: 100%;
+    }
+
+    .contact__left-title {
+        max-width: max-content;
+        position: relative;
+        margin: 0 auto;
+    }
+    .contact__left-title--desktop {
+        display: none;
+    }
+    .contact__left-title--mobile {
+        display: block;
+        font-size: clamp(24px, 14.46px + 2.54vw, 34px);
+    }
+}

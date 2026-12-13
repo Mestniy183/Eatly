@@ -49,13 +49,48 @@
 
                 </div>
             </div>
-
         </div>
+         </header>
 
         <main class="main">
-            <section class="hero">
+            <section class="contact">
                 <div class="container">
-                    
+                    <div class="contact__wrapper">
+                        <div class="contact__left">
+                            <h2 class="contact__left-title contact__left-title--desktop">
+                                Just Contact
+                            </h2>
+                            <h2 class="contact__left-title contact__left-title--mobile">
+                                 Contact Us
+                            </h2>
+                            <picture>
+                                <img class="contact__arrow-icon" src="img-contact/arrow-left.svg" alt="">
+                            </picture>
+                            
+                            <picture>
+                             <source media="(max-width: 1024px)" srcset="img-contact/contact-phone-tablet.png">
+                            <img class="contact__phone" src="img-contact/contact-phone.png" alt="phone">
+                            </picture>
+                        </div>
+
+                        <div class="contact__right">
+                            <h2 class="contact__right-title">
+                                Customer
+                                <span class="contact__right-title--purple">
+                                    Support
+                                </span>
+                            </h2>
+                            <form class="contact__form" action="">
+                                <input class="contact__input" type="text" placeholder="FULL NAME">
+                                <input class="contact__input" type="text" placeholder="ENTER YOUR EMAIL ">
+                                <textarea class="contact__textarea" name="" id=""
+                                    placeholder="Enter The Problem Or Query"></textarea>
+                                <button class="contact__form-btn">
+                                    send now
+                                </button>
+                            </form>
+                        </div>
+                    </div>
                 </div>
             </section>
         </main>
@@ -120,4 +155,4 @@
                 </div>
             </div>
         </footer>
-    </header>
+   

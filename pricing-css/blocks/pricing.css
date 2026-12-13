@@ -24,6 +24,10 @@
     border-bottom: 1px solid #cbcbcb;
 }
 
+.pricing__wrapper--mobile {
+    display: none;
+}
+
 .pricing__row--head {
     padding-bottom: 37px;
 }
@@ -143,6 +147,10 @@
 @media(max-width: 768px) {
     .pricing__wrapper--big {
         display: none;
+    }
+
+    .pricing__wrapper--mobile {
+        display: block;
     }
 
     .pricing {
